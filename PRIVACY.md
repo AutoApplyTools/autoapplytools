@@ -58,4 +58,4 @@ Auto Apply Tools uses user data only to provide or improve the extension's coupo
 
 For privacy questions, contact the repository owner through GitHub:
 
-https://github.com/AutoApplyTools/auto-apply-for-circle-offers
+https://github.com/AutoApplyTools/autoapplytools
